@@ -70,3 +70,5 @@
 
 
 
+# 참고한 페이지
+> http://itwiki.kr/w/OSI_7%EA%B3%84%EC%B8%B5
