@@ -71,4 +71,4 @@
 
 
 # 참고한 페이지
-> http://itwiki.kr/w/OSI_7%EA%B3%84%EC%B8%B5
+> 공대위키 OSI 7계층 : http://itwiki.kr/w/OSI_7%EA%B3%84%EC%B8%B5
