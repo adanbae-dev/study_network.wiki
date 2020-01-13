@@ -67,8 +67,23 @@
 
 # 2주차
 
+## 계층 7 : 응용 계층(Application Layer)
+
+## 계층 6 : 표현 계층(Presentation Layer)
+
+## 계층 5 : 세션 계층(Session Layer)
+
+## 계층 4 : 전송 계층(Transport Layer)
+
+## 계층 3 : 네트워크 계층(Network Layer)
+
+## 계층 2 : 데이터 링크 계층(Data Link Layer)
+
+## 계층 1 : 물리 계층(Physical Layer)
 
 
 
 # 참고한 페이지
 > 공대위키 OSI 7계층 : http://itwiki.kr/w/OSI_7%EA%B3%84%EC%B8%B5
+> 전송 제어 프로토콜 TCP : https://ko.wikipedia.org/wiki/%EC%A0%84%EC%86%A1_%EC%A0%9C%EC%96%B4_%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C
+> 사용자 데이터그램 프로토콜 UDP : https://ko.wikipedia.org/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90_%EB%8D%B0%EC%9D%B4%ED%84%B0%EA%B7%B8%EB%9E%A8_%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C
